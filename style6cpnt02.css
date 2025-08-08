@@ -1,0 +1,38 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family: sans-serif;
+    font-weight: bold;
+}
+.beautyandfashion{
+    display:flex;
+    margin:4px;
+    background-color:rgba(128, 128, 128, 0.2);
+    height:70px;
+    width:100vw;
+}
+.image{
+    background-image: url(/resouces/han-so-hee.jpg);
+    width:100vw;
+    height:75vh;
+    background-size: cover;
+    box-sizing: border-box;
+    position:center;
+    display:flex;
+    align-items: flex-end;
+    color:white;
+    padding:20px;
+    font-size: 62px;
+}
+h1{
+    border-left: 20px solid rgb(165, 81, 42);
+    padding-left: 30px;
+    font-size: 68px;
+}
+p{
+    font-size: 46px;
+    padding:20px;
+}

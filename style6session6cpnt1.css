@@ -1,0 +1,39 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family: sans-serif;
+    font-weight:bold;
+}
+h1{
+    border-left: 30px solid rgb(255, 102, 0);
+    font-size: 60px;
+    width:10vw;
+    height:60px;
+    display:inline-block;
+    margin-right: 10px;
+    padding-left:  20px;
+    align-items: center;
+}
+img{
+    width:100%;
+    height:60vh;
+    margin-top:20px;
+
+
+}
+p{
+    padding:20px;
+}
+.contents{
+    font-size:70px;
+}
+.news{
+    color:grey;
+    font-size: 50px;
+}
+.fact{
+    font-size: 52px;
+}
